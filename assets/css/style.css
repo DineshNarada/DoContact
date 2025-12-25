@@ -1,0 +1,273 @@
+/* Font Face Declaration */
+@font-face {
+    font-family: 'Heebo Cyrillic';
+    src: url('../font/heebocyrillic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* DoContact Form Styles */
+
+.docontact-form-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    /*align-items: center;*/
+    max-width: 800px;
+    width: 90%;
+    margin: 100px auto;
+    padding: 20px;
+    gap: 20px;  
+    box-sizing: border-box;
+    font-family: 'Heebo Cyrillic',  Arial, sans-serif;
+}
+
+.docontact-form {
+    background: #ffffff;
+    padding: 30px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.docontact-form-group {
+    margin-bottom: 20px;
+}
+
+.docontact-form-group:last-child {
+    margin-bottom: 0;
+}
+
+.docontact-form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+    font-size: 14px;
+}
+
+.docontact-form-group label .required {
+    color: #d32f2f;
+    margin-left: 2px;
+}
+
+.docontact-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box;
+}
+
+.docontact-input:focus {
+    outline: none;
+    border-color: #0073aa;
+    box-shadow: 0 0 0 3px rgba(0, 115, 170, 0.1);
+}
+
+.docontact-textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.docontact-input.error {
+    border-color: #d32f2f;
+}
+
+.error-message {
+    display: block;
+    color: #d32f2f;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.docontact-button {
+    background: #0073aa;
+    color: #ffffff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 100%;
+    text-align: center;
+}
+
+.docontact-button:hover {
+    background: #005a87;
+    transform: translateY(-1px);
+}
+
+.docontact-button:active {
+    transform: translateY(0);
+}
+
+.docontact-button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Loading Animation */
+.docontact-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    background: #f5f5f5;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #555;
+}
+
+.docontact-loading .spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: docontact-spin 1s linear infinite;
+}
+
+@keyframes docontact-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Message Display */
+.docontact-message {
+    padding: 15px 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.docontact-message.success {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.docontact-message.error {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .docontact-form {
+        padding: 20px;
+    }
+
+    .docontact-input,
+    .docontact-button {
+        font-size: 16px;
+    }
+
+    .docontact-form-group {
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .docontact-form-wrapper {
+        margin: 10px 0;
+    }
+
+    .docontact-form {
+        padding: 15px;
+    }
+
+    .docontact-input {
+        padding: 10px;
+    }
+
+    .docontact-button {
+        padding: 10px;
+    }
+
+    .docontact-textarea {
+        min-height: 100px;
+    }
+}
+
+/* Thank You Page Styles */
+.docontact-thankyou-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    max-width: 800px;
+    width: 90%;
+    margin: 100px auto;
+    padding: 20px;
+    gap: 20px;
+    box-sizing: border-box;
+    font-family: 'Heebo Cyrillic', Arial, sans-serif;
+}
+
+.docontact-thankyou-content {
+    background: #ffffff;
+    padding: 30px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.docontact-thankyou-content h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.docontact-thankyou-content p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.docontact-submission-summary {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 4px;
+    border-left: 4px solid #0073aa;
+}
+
+.docontact-submission-summary h4 {
+    margin-top: 0;
+    color: #333;
+}
+
+.docontact-submission-summary p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.docontact-button-secondary {
+    background: #f0f0f0;
+    color: #333;
+    padding: 12px 30px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.docontact-button-secondary:hover {
+    background: #e0e0e0;
+}
